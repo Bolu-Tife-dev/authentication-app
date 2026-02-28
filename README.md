@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Next.js Authentication Project 🔐
 
-## Getting Started
+A modern authentication system built with Next.js, JWT, Supabase, and Tailwind CSS. This project demonstrates secure user registration, login, and protected routes, perfect for portfolio projects or learning full-stack development.
 
-First, run the development server:
+Features ✨
 
-```bash
+User Authentication: Secure login and signup using JWT tokens.
+
+Supabase Integration: Backend database and authentication management.
+
+Protected Routes: Only authenticated users can access certain pages.
+
+Responsive UI: Built with Tailwind CSS for a clean, modern look.
+
+User Profile: Display and update user information after login.
+
+JWT Token Handling: Securely store and validate access tokens.
+
+Tech Stack 🛠️
+
+Frontend: Next.js
+
+Backend/Database: Supabase
+
+Authentication: JWT (JSON Web Tokens)
+
+Styling: Tailwind CSS
+
+State Management: React Context API (optional, for auth state)
+
+Getting Started 🚀
+Prerequisites
+
+Node.js >= 18.x
+
+npm or yarn
+
+Supabase account
+
+Installation
+
+Clone the repository
+
+git clone https://github.com/yourusername/your-repo-name.git
+cd your-repo-name
+
+Install dependencies
+
+npm install
+# or
+yarn install
+
+Set up environment variables
+Create a .env.local file in the root directory:
+
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+JWT_SECRET=your_jwt_secret
+
+Run the development server
+
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
+ to see the app in action.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Folder Structure 📂
+/app
+  /auth           # Login and signup pages
+  /dashboard      # Protected user pages
+/components       # Reusable UI components
+/lib              # Supabase client and JWT helpers
+/styles           # Tailwind CSS styles
+Usage 🖥️
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Signup: Create a new account with email and password.
 
-## Learn More
+Login: Authenticate with registered credentials.
 
-To learn more about Next.js, take a look at the following resources:
+Dashboard: Access protected pages with JWT token validation.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Profile: Update your user details in Supabase.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Contributing 🤝
 
-## Deploy on Vercel
+Contributions are welcome! If you want to improve the project:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Fork the repository
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Create a new branch (git checkout -b feature/your-feature)
+
+Commit your changes (git commit -m 'Add new feature')
+
+Push to the branch (git push origin feature/your-feature)
+
+Open a Pull Request
