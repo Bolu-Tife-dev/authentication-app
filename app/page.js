@@ -97,4 +97,4 @@ const features = [
   },
 ];
 
-const techStack = ['Next.js 14', 'App Router', 'MongoDB', 'Mongoose', 'bcrypt', 'JWT', 'Tailwind CSS'];
+const techStack = ['Next.js 14', 'App Router', 'Supabase', 'bcrypt', 'JWT', 'Tailwind CSS'];
