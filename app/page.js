@@ -23,7 +23,7 @@ export default function HomePage() {
 
           {/* Subheadline */}
           <p className="text-lg sm:text-xl text-gray-500 dark:text-gray-400 max-w-xl mx-auto mb-10 leading-relaxed">
-            A production-grade authentication system built with Next.js, MongoDB, and JWT.
+            A production-grade authentication system built with Next.js, Supabase, and JWT.
             Register, login, and manage your profile securely.
           </p>
 
